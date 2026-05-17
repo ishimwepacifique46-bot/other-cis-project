@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    width: 100%;
+    height: 100vh; /* full screen height */
+    background: linear-gradient(to top, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.5) 50%), url('1.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* Navigation Bar */
+.navbar {
+    max-width: 1200px;
+    height: 75px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #ff72ff;
+    font-size: 35px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    padding-left: 20px;
+}
+
+.menu {
+    flex: 1;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul li {
+    list-style: none;
+    margin: 0 30px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: red;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+}
+
+ul li a:hover {
+    color: blue;
+}
+
+/* Search box */
+.search {
+    display: flex;
+    align-items: center;
+}
+
+.srch {
+    font-family: 'Times New Roman', serif;
+    width: 150px;
+    height: 40px;
+    background: transparent;
+    border: 1px solid red;
+    border-right: none;
+    color: red;
+    font-size: 16px;
+    padding: 0 10px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+.btn {
+    width: 100px;
+    height: 42px;
+    background: #ff72ff;
+    border: none;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: indigo;
+    color: aqua;
+}
+
+.btn:focus,
+.srch:focus {
+    outline: none;
+}
+
+/* Content section */
+.content {
+    max-width: 1200px;
+    margin: auto;
+    color: aliceblue;
+    position: relative;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+
+.content .par {
+    padding-left: 20px;
+    padding-bottom: 25px;
+    font-family: Arial;
+    letter-spacing: 1.2px;
+    line-height: 30px;
+}
+
+.content h1 {
+    font-family: 'Times New Roman';
+    font-size: 50px;
+    padding-left: 20px;
+    margin-top: 9%;
+    letter-spacing: 2px;
+}
+
+.content .cn {
+    width: 160px;
+    height: 40px;
+    background: #ff72ff;
+    border: none;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.content .cn:hover {
+    background-color: white;
+    color: #ff72ff;
+}
+
+.content .cna {
+    text-decoration: none;
+    color: black;
+}
+
+.content span {
+    color: goldenrod;
+    font-size: 60px;
+}
+
+/* Form box */
+.form {
+    width: 350px; /* bigger size */
+    height: 450px; /* taller */
+    background: linear-gradient(to top, rgba(0,0,0,0.85), rgba(0,0,0,0.85) 50%);
+    position: absolute;
+    top: 180px; /* pushed lower */
+    left: 850px;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.6);
+}
+
+/* Form heading */
+.form h2 {
+    width: 250px;
+    font-family: sans-serif;
+    text-align: center;
+    color: green;
+    font-size: 24px;
+    background-color: white;
+    border-radius: 10px;
+    margin: 10px auto 25px;
+    padding: 10px;
+}
+
+/* Input fields */
+.form input {
+    width: 90%;
+    height: 40px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid brown;
+    color: azure;
+    font-size: 16px;
+    margin-bottom: 25px;
+    outline: none;
+    padding-left: 10px;
+}
+
+.form input::placeholder {
+    color: lightgray;
+}
+
+/* Button inside form */
+.form .btn {
+    width: 90%;
+    height: 40px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.form .btn a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* Small text below form */
+.link {
+    color: white;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.link a {
+    color: #ff72ff;
+    text-decoration: none;
+}
+
+.liw {
+    color: white;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* Icons */
+.icon ion-icon {
+    color: whitesmoke;
+    font-size: 30px;
+    padding-left: 14px;
+    padding-top: 5px;
+    transition: 0.3s ease;
+}
+
+.icon ion-icon:hover {
+    color: red;
+}
